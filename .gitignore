@@ -1,0 +1,16 @@
+# R and RStudio session / temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Generated plots and log outputs (regenerate via R scripts)
+*.png
+*.pdf
+Rscript.log
+
+# Windows and macOS system files
+Thumbs.db
+Desktop.ini
+.DS_Store
