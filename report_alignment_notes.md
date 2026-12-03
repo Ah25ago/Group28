@@ -14,3 +14,16 @@ The full GitHub log output is placed in Appendix B. It records collaborative bra
    Broader impact: Standardized the distribution and company-size visualisations in R so salary spread, normality, and group differences are clearly communicated in the presentation and report.
 3. Commit Message: [Insert Manoj statistical test commit message once merged]
    Broader impact: Implemented the pairwise t-test hypothesis workflow in R, enabling objective p-value evaluation and supporting the report's conclusions on salary differences across company sizes.
+
+## Krathik's Verified Outputs (`normality-histogram` / `Analysis.R`)
+- Overall sample size: n = 840 (Data Scientist role only)
+- Overall Mean Annual Salary (USD): $140,870
+- Overall Median Annual Salary (USD): $141,525
+- Visual alignment checklist:
+  - [x] Axes start flush at (0, 0) with USD formatting
+  - [x] Histogram bins set to $20,000 width up to $420,000
+  - [x] High-resolution anti-aliased normal curve overlay (`#0044CC`) and legend included
+
+## Updated Section 5.6 Entry #2
+2. Commit Message: Add summary statistics and normal-curve salary histogram to Analysis.R
+   Broader impact: Established overall Data Scientist salary benchmarks (mean $140,870, median $141,525) and a normal-curve distribution plot in R, supporting distribution assessment prior to company-size comparisons.
