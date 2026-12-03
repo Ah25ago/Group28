@@ -24,3 +24,17 @@ The full GitHub log output is placed in Appendix B. It records collaborative bra
 ## Updated Section 5.6 Entry #2
 2. Commit Message: Add summary statistics and normal-curve salary histogram to Analysis.R
    Broader impact: Established overall Data Scientist salary benchmarks (mean $140,870, median $141,525) and a normal-curve distribution plot in R, supporting distribution assessment prior to company-size comparisons.
+
+## Sahil's Verified Outputs (`company-size-boxplot` / `Analysis.R`)
+- Group sample sizes & mean annual salaries (USD):
+  - Small: n = 28, mean = $58,168
+  - Medium: n = 713, mean = $148,883
+  - Large: n = 99, mean = $106,550
+- Boxplot (`salary_by_company_size.png`) alignment checklist:
+  - [x] Ordered categories (`Small`, `Medium`, `Large`) with sample counts on x-axis
+  - [x] Formatted USD y-axis starting at $0 up to $450,000
+  - [x] Group mean markers (red diamonds) and legend included
+
+## Section 5.6 Commit Entry (Sahil)
+- Commit Message: Add company-size salary boxplot with group means and legend to Analysis.R
+  Broader impact: Visualized median, interquartile range, and group mean salaries across Small ($58,168), Medium ($148,883), and Large ($106,550) companies, making cross-group salary disparities clear prior to pairwise hypothesis testing.
