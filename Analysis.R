@@ -43,3 +43,43 @@ lines(x_vals, y_vals * length(ds$salary_in_usd) * bin_width, col = "#0044CC", lw
 
 legend("topright", legend = "Normal Curve Overlay", col = "#0044CC", lwd = 2.5, bty = "n")
 dev.off()
+# --- Company-Size Comparison: Boxplot (Sahil) ---
+ds$company_size <- factor(ds$company_size, levels = c("S", "M", "L"), labels = c("Small", "Medium", "Large"))
+
+png("salary_by_company_size.png", width = 1800, height = 1100, res = 150, type = "cairo")
+par(mar = c(5, 6, 4, 2) + 0.1)
+
+group_cols <- c("#9ECAE1", "#A8DFB5", "#FDD0A2")
+boxplot(
+  salary_in_usd ~ company_size,
+  data = ds,
+  col = group_cols,
+  border = "black",
+  main = "Data Scientist Annual Salaries by Company Size (n = 840)",
+  xlab = "Company Size Category",
+  ylab = "",
+  axes = FALSE
+)
+
+# Formatted axes and horizontal y-axis labels
+axis(1, at = 1:3, labels = c("Small (n = 28)", "Medium (n = 713)", "Large (n = 99)"))
+y_ticks <- seq(0, 450000, by = 50000)
+axis(2, at = y_ticks, labels = format(y_ticks, big.mark = ",", scientific = FALSE), las = 1)
+mtext("Annual Salary (USD $)", side = 2, line = 4.5)
+box()
+
+# Mark group means ($58,168, $148,883, $106,550) on the boxplot
+group_means <- tapply(ds$salary_in_usd, ds$company_size, mean)
+points(1:3, group_means, pch = 18, col = "red", cex = 1.5)
+
+legend(
+  "topleft",
+  legend = c("Small", "Medium", "Large", "Group Mean (USD)"),
+  fill = c(group_cols, NA),
+  border = c("black", "black", "black", NA),
+  pch = c(NA, NA, NA, 18),
+  col = c(NA, NA, NA, "red"),
+  pt.cex = 1.5,
+  bty = "n"
+)
+dev.off()
