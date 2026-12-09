@@ -1,6 +1,6 @@
 # Group 28 Alignment & Section 5.6 Draft
 
-## Amulya's Verified Dataset Filter (job_title == "Data Scientist") - filter.R
+## Amulya's Verified Dataset Filter (job_title == "Data Scientist") - filter_data.R
 
 - Sample size: n = 840
 - Counts by company_size: Small = 28, Medium = 713, Large = 99
