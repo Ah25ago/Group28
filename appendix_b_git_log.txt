@@ -1,7 +1,10 @@
 Repository: https://github.com/Ah25ago/Group28.git
 
-* 92a50ca | 2026-12-09 | Ah25ago |  (origin/main, origin/HEAD) Remove commented log sections from Analysis.R
-*   2a69567 | 2026-12-09 | Ah25ago |  (HEAD -> main) Merge branch 'main' of https://github.com/Ah25ago/Group28
+* 7287c86 | 2026-12-09 | Ah25ago |  (HEAD -> main, origin/main, origin/HEAD) Clean up merge markers and duplicate dev.off() in Analysis.R
+* c9a5bc6 | 2026-12-09 | Ah25ago |  Clean up merge markers and duplicate dev.off() in Analysis.R
+* 5c51aaf | 2026-12-09 | Ah25ago |  Refresh appendix_b_git_log.txt with final cleanup commit
+* 92a50ca | 2026-12-09 | Ah25ago |  Remove commented log sections from Analysis.R
+*   2a69567 | 2026-12-09 | Ah25ago |  Merge branch 'main' of https://github.com/Ah25ago/Group28
 |\  
 | *   56ca667 | 2026-12-09 | PraveenKumar-Herts |  Merge pull request #21 from Ah25ago/appendix-b-git-log
 | |\  
