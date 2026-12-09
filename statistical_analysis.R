@@ -20,5 +20,15 @@ pairwise_res <- pairwise.t.test(
   p.adjust.method = "bonferroni"
 )
 
+p_mat <- pairwise_res$p.value
+
+format_p <- function(p) {
+  if (is.na(p)) return("NA")
+  if (p < 1e-6) return("< 0.000001")
+  formatC(p, format = "f", digits = 6)
+}
+
 cat("\n--- Pairwise t-Test P-Values (Bonferroni Adjusted) ---\n")
-print(round(pairwise_res$p.value, 6))
+cat("Small vs Medium: p =", format_p(p_mat["Medium", "Small"]), "\n")
+cat("Small vs Large : p =", format_p(p_mat["Large", "Small"]), "\n")
+cat("Medium vs Large: p =", format_p(p_mat["Large", "Medium"]), "\n")
