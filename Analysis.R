@@ -63,6 +63,7 @@ legend(
 dev.off()
 
 # -------------------------------------------------------------------------
+# appendix-b-git-log
 # 2. Main Plot: Annual Salary (USD) by Company Size (Sahil)
 # -------------------------------------------------------------------------
 png("salary_by_company_size.png", width = 1800, height = 1100, res = 150, type = "cairo")
@@ -71,7 +72,11 @@ par(mar = c(5.5, 6.5, 4, 2) + 0.1)
 group_counts <- table(ds$company_size)
 group_labels <- paste0(names(group_counts), "\n(n = ", as.numeric(group_counts), ")")
 group_means  <- tapply(ds$salary_in_usd, ds$company_size, mean)
+#appendix-b-git-log
+box_colors   <- c("#F4B183", "#A9D18E", "#9DC3E6")  # Distinct colours for Small, Medium, Large
+=======
 box_colors   <- c("#F4B183", "#A9D18E", "#9DC3E6")
+
 
 boxplot(
   salary_in_usd ~ company_size,
@@ -113,4 +118,7 @@ legend(
   cex = 1.0
 )
 
+#appendix-b-git-log
+dev.off()
+=======
 dev.off()
