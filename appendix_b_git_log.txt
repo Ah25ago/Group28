@@ -1,0 +1,86 @@
+Repository: https://github.com/Ah25ago/Group28.git
+
+* 487fba5 | 2026-12-09 | Ah25ago |  (HEAD -> main, origin/main, origin/HEAD) Rename filter.R to filter_data.R in alignment notes
+*   4a08191 | 2026-12-09 | ManojRayan-herts |  Merge pull request #16 from Ah25ago/company-size-boxplot
+|\  
+| * 93be087 | 2026-12-09 | Ah25ago |  (origin/company-size-boxplot, company-size-boxplot) Refine company-size boxplot colours, axis spacing, and labels
+| | * 9a1abd0 | 2026-12-09 | Ah25ago |  (appendix-b-git-log) Update Analysis.R boxplot colours, axis spacing, and labels
+| |/  
+|/|   
+* |   38960cd | 2026-12-09 | Ah25ago |  Merge pull request #15 from Ah25ago/group-summary-stats
+|\ \  
+| * | 89d4f65 | 2026-12-09 | Ah25ago |  (origin/group-summary-stats, group-summary-stats) Add company-size group summary table to statistical_analysis.R
+|/ /  
+* |   c458695 | 2026-12-09 | ManojRayan-herts |  Merge pull request #14 from Ah25ago/pairwise-t-tests
+|\ \  
+| * \   fc5ac39 | 2026-12-09 | ManojRayan-herts |  Merge branch 'main' into pairwise-t-tests
+| |\ \  
+| |/ /  
+|/| |   
+* | |   aa03d20 | 2026-12-09 | ManojRayan-herts |  Merge pull request #12 from Ah25ago/report-alignment
+|\ \ \  
+| * \ \   04bbf3d | 2026-12-09 | ManojRayan-herts |  Merge branch 'main' into report-alignment
+| |\ \ \  
+| |/ / /  
+|/| | |   
+* | | |   db89eac | 2026-12-09 | ManojRayan-herts |  Merge pull request #11 from Ah25ago/pairwise-t-tests
+|\ \ \ \  
+* \ \ \ \   f8258d5 | 2026-12-03 | ManojRayan-herts |  Merge pull request #10 from Ah25ago/pairwise-t-tests
+|\ \ \ \ \  
+| | | * | | 97462c5 | 2026-12-03 | Ah25ago |  (origin/report-alignment) Revise dataset filter details and clean up commit messages
+| | | | * | 2e0da84 | 2026-12-09 | ManojRayan-herts |  (origin/pairwise-t-tests, pairwise-t-tests) Add Manoj pairwise t-test alignment notes and Section 5.6 entry
+| | | |/ /  
+| | |/| |   
+| | * | | 1536ad1 | 2026-12-09 | ManojRayan-herts |  Create statistical_analysis.R with Bonferroni-adjusted pairwise t-tests
+| |/ / /  
+| * / / 9533618 | 2026-12-03 | ManojRayan-herts |  Create statistical_analysis.R with Bonferroni-adjusted pairwise t-tests
+|/ / /  
+* | | 71a9e8f | 2026-12-03 | Sahil-herts |  Add Sahil boxplot alignment notes and Section 5.6 commit entry
+* | |   19ef60e | 2026-12-03 | Sahil-herts |  Merge pull request #9 from Ah25ago/company-size-boxplot
+|\ \ \  
+| | |/  
+| |/|   
+| * | 1717d19 | 2026-12-03 | Sahil-herts |  Add company-size salary boxplot with group means and legend to Analysis.R
+|/ /  
+* | 0e3230c | 2026-12-03 | Ah25ago |  Fix formatting in report_alignment_notes.md
+* | 4fa59c2 | 2026-12-03 | Ah25ago |  Update title for Verified Dataset Filter section
+* | 4a2b229 | 2026-12-03 | Ah25ago |  Revise dataset filter details and commit impacts
+* |   8677404 | 2026-12-03 | kn25aba |  Merge pull request #8 from Ah25ago/update-notes-krathik
+|\ \  
+| * | dbbb5d0 | 2026-12-03 | Krathik |  (origin/update-notes-krathik) Update report alignment notes with Krathik summary stats and commit entry
+|/ /  
+* |   624039b | 2026-12-03 | kn25aba |  Merge pull request #7 from Ah25ago/normality-histogram
+|\ \  
+| * | f269358 | 2026-12-03 | Krathik |  (origin/normality-histogram) Enable anti-aliasing and high resolution for smooth normal curve
+| * |   8a263c7 | 2026-12-03 | kn25aba |  Merge pull request #6 from Ah25ago/main
+| |\ \  
+| |/ /  
+|/| |   
+* | | f6659f3 | 2026-12-03 | kn25aba |  Merge pull request #5 from Ah25ago/normality-histogram
+|\| | 
+| * | fb10df5 | 2026-12-03 | Krathik |  Start histogram x-axis and y-axis flush at 0
+|/ /  
+* |   19205bf | 2026-12-03 | kn25aba |  Merge pull request #4 from Ah25ago/normality-histogram
+|\ \  
+| * | ca36472 | 2026-12-03 | Krathik |  Add summary statistics and normal-curve salary histogram to Analysis.R
+* | |   c109978 | 2026-12-03 | kn25aba |  Merge pull request #3 from Ah25ago/report-alignment
+|\ \ \  
+| |/ /  
+|/| /   
+| |/    
+| *   adebd03 | 2026-12-03 | kn25aba |  Merge branch 'main' into report-alignment
+| |\  
+| |/  
+|/|   
+* | 2fd2e90 | 2026-12-02 | kn25aba |  Update comment on GitHub log output section
+* |   7537eef | 2026-12-02 | Ah25ago |  Merge pull request #2 from Ah25ago/report-alignment
+|\ \  
+| | * 0d4e190 | 2026-12-02 | kn25aba |  Revise comment on GitHub log output in report
+| |/  
+| * ca55bb9 | 2026-12-02 | Amulya |  Add verified n=840 filter notes and Section 5.6 Git log draft
+|/  
+*   ff05427 | 2026-12-02 | Ah25ago |  (origin/setup-data-filtering) Merge pull request #1 from Ah25ago/setup-data-filtering
+|\  
+| * 7fbec33 | 2026-12-02 | Amulya |  Filter dataset by Data Scientist role (n=840) and add .gitignore
+|/  
+* 61d80d4 | 2026-11-11 | Ah25ago |  Add files via upload

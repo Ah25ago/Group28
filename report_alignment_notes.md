@@ -68,3 +68,13 @@ The full GitHub log output is placed in Appendix B. It records collaborative bra
 ## Section 5.6 Commit Entry (Amulya)
 - Commit Message: Add company-size group summary table to statistical_analysis.R
   Broader impact: Added group-level sample counts, means, standard deviations, and medians across Small, Medium, and Large companies in `statistical_analysis.R`, giving clear descriptive benchmarks alongside the Bonferroni-adjusted pairwise t-test results.
+
+## Praveen's Verified Outputs (`appendix-b-git-log` / `appendix_b_git_log.txt`)
+- Repository & audit log: Exported full branch and commit history from `https://github.com/Ah25ago/Group28.git` into `appendix_b_git_log.txt` for Appendix B
+- Audit trail coverage:
+  - [x] Includes commit hashes, dates, authors, branch/PR decorations, and commit messages
+  - [x] Covers dataset filtering (`n = 840`), visualisations (`Analysis.R`), hypothesis testing and group summaries (`statistical_analysis.R`), and report alignment notes (`report_alignment_notes.md`)
+
+## Section 5.6 Commit Entry (Praveen)
+- Commit Message: Export full repository Git log for Appendix B audit trail
+  Broader impact: Generated a complete, chronological commit and branch log (`appendix_b_git_log.txt`) for Appendix B, documenting every teammate's contributions, pull requests, and iterative updates across the repository.
