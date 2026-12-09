@@ -1,6 +1,5 @@
 # Group 28 Alignment & Section 5.6 Draft
 
-
 ## Amulya's Verified Dataset Filter (job_title == "Data Scientist") - filter.R
 
 - Sample size: n = 840
@@ -40,4 +39,21 @@ The full GitHub log output is placed in Appendix B. It records collaborative bra
 ## Section 5.6 Commit Entry (Sahil)
 - Commit Message: Add company-size salary boxplot with group means and legend to Analysis.R
   Broader impact: Visualized median, interquartile range, and group mean salaries across Small ($58,168), Medium ($148,883), and Large ($106,550) companies, making cross-group salary disparities clear prior to pairwise hypothesis testing.
+
+
+## Manoj's Verified Outputs (`pairwise-t-tests` / `statistical_analysis.R`)
+- Script & dataset: `statistical_analysis.R` sourcing `filter_data.R` (n = 840 Data Scientists across `Small`, `Medium`, and `Large` company sizes)
+- Statistical test & formatting configuration:
+  - [x] `company_size` ordered cleanly as `Small` (n = 28), `Medium` (n = 713), and `Large` (n = 99)
+  - [x] Pairwise comparisons executed via `pairwise.t.test(ds$salary_in_usd, ds$company_size, p.adjust.method = "bonferroni")`
+  - [x] Formatted p-value output (`formatC(..., format = "f", digits = 6)` with `< 0.000001` threshold for p < 1e-6) avoids misleading `0` or `0.000000` values
+- Pairwise t-test p-values (Bonferroni-adjusted):
+  - Small vs Medium: p < 0.000001
+  - Small vs Large: p = 0.000251
+  - Medium vs Large: p < 0.000001
+
+## Section 5.6 Commit Entry (Manoj)
+- Commit Message: Create statistical_analysis.R with Bonferroni-adjusted pairwise t-tests
+  Broader impact: Separated hypothesis testing into a dedicated script (`statistical_analysis.R`) and implemented Bonferroni-adjusted pairwise t-tests with clear p-value formatting across company sizes, providing objective evidence to evaluate salary differences in the report and presentation.
+
 
