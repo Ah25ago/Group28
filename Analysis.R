@@ -71,7 +71,10 @@ par(mar = c(5.5, 6.5, 4, 2) + 0.1)
 group_counts <- table(ds$company_size)
 group_labels <- paste0(names(group_counts), "\n(n = ", as.numeric(group_counts), ")")
 group_means  <- tapply(ds$salary_in_usd, ds$company_size, mean)
+<<<<<<< HEAD
 
+=======
+>>>>>>> aeb7148 (Clean up merge markers and duplicate dev.off() in Analysis.R)
 box_colors   <- c("#F4B183", "#A9D18E", "#9DC3E6")  # Distinct colours for Small, Medium, Large
 
 
@@ -118,3 +121,4 @@ legend(
 
 
 dev.off()
+
