@@ -57,3 +57,14 @@ The full GitHub log output is placed in Appendix B. It records collaborative bra
   Broader impact: Separated hypothesis testing into a dedicated script (`statistical_analysis.R`) and implemented Bonferroni-adjusted pairwise t-tests with clear p-value formatting across company sizes, providing objective evidence to evaluate salary differences in the report and presentation.
 
 
+
+## Amulya's Verified Outputs (`group-summary-stats` / `statistical_analysis.R`)
+- Script & dataset: `statistical_analysis.R` sourcing `filter_data.R` (n = 840 Data Scientists across `Small`, `Medium`, and `Large` company sizes)
+- Group summary statistics by company size (USD):
+  - Small (n = 28): Mean = $58,168, SD = $32,637, Median = $54,817
+  - Medium (n = 713): Mean = $148,883, SD = $56,518, Median = $145,300
+  - Large (n = 99): Mean = $106,550, SD = $66,475, Median = $103,691
+
+## Section 5.6 Commit Entry (Amulya)
+- Commit Message: Add company-size group summary table to statistical_analysis.R
+  Broader impact: Added group-level sample counts, means, standard deviations, and medians across Small, Medium, and Large companies in `statistical_analysis.R`, giving clear descriptive benchmarks alongside the Bonferroni-adjusted pairwise t-test results.

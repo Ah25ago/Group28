@@ -32,3 +32,15 @@ cat("\n--- Pairwise t-Test P-Values (Bonferroni Adjusted) ---\n")
 cat("Small vs Medium: p =", format_p(p_mat["Medium", "Small"]), "\n")
 cat("Small vs Large : p =", format_p(p_mat["Large", "Small"]), "\n")
 cat("Medium vs Large: p =", format_p(p_mat["Large", "Medium"]), "\n")
+
+# --- Group Summary Statistics by Company Size (Amulya) ---
+group_summary <- data.frame(
+  Count = as.numeric(table(ds$company_size)),
+  Mean_USD = round(tapply(ds$salary_in_usd, ds$company_size, mean), 0),
+  SD_USD = round(tapply(ds$salary_in_usd, ds$company_size, sd), 0),
+  Median_USD = round(tapply(ds$salary_in_usd, ds$company_size, median), 0)
+)
+rownames(group_summary) <- names(table(ds$company_size))
+
+cat("\n--- Group Summary Statistics by Company Size (USD) ---\n")
+print(group_summary)
