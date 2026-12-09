@@ -1,12 +1,35 @@
 Repository: https://github.com/Ah25ago/Group28.git
 
-* 487fba5 | 2026-12-09 | Ah25ago |  (HEAD -> main, origin/main, origin/HEAD) Rename filter.R to filter_data.R in alignment notes
-*   4a08191 | 2026-12-09 | ManojRayan-herts |  Merge pull request #16 from Ah25ago/company-size-boxplot
+* 92a50ca | 2026-12-09 | Ah25ago |  (origin/main, origin/HEAD) Remove commented log sections from Analysis.R
+*   2a69567 | 2026-12-09 | Ah25ago |  (HEAD -> main) Merge branch 'main' of https://github.com/Ah25ago/Group28
 |\  
-| * 93be087 | 2026-12-09 | Ah25ago |  (origin/company-size-boxplot, company-size-boxplot) Refine company-size boxplot colours, axis spacing, and labels
-| | * 9a1abd0 | 2026-12-09 | Ah25ago |  (appendix-b-git-log) Update Analysis.R boxplot colours, axis spacing, and labels
+| *   56ca667 | 2026-12-09 | PraveenKumar-Herts |  Merge pull request #21 from Ah25ago/appendix-b-git-log
+| |\  
+| | *   d4cfd68 | 2026-12-09 | PraveenKumar-Herts |  Merge pull request #20 from Ah25ago/main
+| | |\  
+| | |/  
+| |/|   
+| * | 36353a4 | 2026-12-09 | PraveenKumar-Herts |  Merge pull request #19 from Ah25ago/appendix-b-git-log
+| |\| 
+| | *   8417887 | 2026-12-09 | PraveenKumar-Herts |  Merge pull request #18 from Ah25ago/main
+| | |\  
+| | |/  
+| |/|   
+| * | f957c7e | 2026-12-09 | PraveenKumar-Herts |  Merge pull request #17 from Ah25ago/appendix-b-git-log
+| |\| 
+| | *   9f58f40 | 2026-12-09 | PraveenKumar-Herts |  Merge branch 'main' into appendix-b-git-log
+| | |\  
+| | |/  
+| |/|   
+| | * 9a1abd0 | 2026-12-09 | Ah25ago |  (origin/appendix-b-git-log, appendix-b-git-log) Update Analysis.R boxplot colours, axis spacing, and labels
+* | | 88b9678 | 2026-12-09 | Ah25ago |  Export full repository Git log for Appendix B audit trail
+|/ /  
+* | 487fba5 | 2026-12-09 | Ah25ago |  Rename filter.R to filter_data.R in alignment notes
+* |   4a08191 | 2026-12-09 | ManojRayan-herts |  Merge pull request #16 from Ah25ago/company-size-boxplot
+|\ \  
 | |/  
 |/|   
+| * 93be087 | 2026-12-09 | Ah25ago |  (origin/company-size-boxplot, company-size-boxplot) Refine company-size boxplot colours, axis spacing, and labels
 * |   38960cd | 2026-12-09 | Ah25ago |  Merge pull request #15 from Ah25ago/group-summary-stats
 |\ \  
 | * | 89d4f65 | 2026-12-09 | Ah25ago |  (origin/group-summary-stats, group-summary-stats) Add company-size group summary table to statistical_analysis.R
