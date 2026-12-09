@@ -1,85 +1,116 @@
+# Close any open graphics devices before starting
+while (!is.null(dev.list())) dev.off()
+
 # Load filtered Data Scientist dataset (n = 840)
 source("filter_data.R")
 
-# Summary statistics for annual salary (USD)
-salary_mean <- mean(ds$salary_in_usd)
+# Ensure company_size has clean display order
+ds$company_size <- factor(ds$company_size, levels = c("Small", "Medium", "Large"))
+
+# Overall summary statistics for annual salary (USD)
+salary_mean   <- mean(ds$salary_in_usd)
 salary_median <- median(ds$salary_in_usd)
-salary_sd <- sd(ds$salary_in_usd)
+salary_sd     <- sd(ds$salary_in_usd)
 
 cat("Overall Mean Salary (USD):", round(salary_mean, 0), "\n")
 cat("Overall Median Salary (USD):", round(salary_median, 0), "\n")
 cat("Overall SD Salary (USD):", round(salary_sd, 0), "\n")
 
-# Distribution check: High-resolution anti-aliased histogram starting at (0, 0)
+# -------------------------------------------------------------------------
+# 1. Supplementary Plot: Overall Salary Histogram + Normal Curve Overlay
+# -------------------------------------------------------------------------
 png("salary_histogram.png", width = 1800, height = 1100, res = 150, type = "cairo")
 par(mar = c(5, 5, 4, 2) + 0.1)
 
+breaks_vec <- seq(0, 420000, by = 20000)
+bin_width  <- 20000
+
 hist_info <- hist(
   ds$salary_in_usd,
-  breaks = seq(0, 420000, by = 20000),
+  breaks = breaks_vec,
   col = "#A8DFB5",
   border = "black",
   main = "Distribution of Data Scientist Annual Salaries (n = 840)",
   xlab = "Annual Salary (USD $)",
   ylab = "Frequency (Number of Data Scientists)",
   xlim = c(0, 420000),
-  ylim = c(0, 150),
+  ylim = c(0, 160),
   xaxs = "i",
   yaxs = "i",
   axes = FALSE
 )
 
-# Draw x-axis and y-axis starting flush at 0
-x_ticks <- seq(0, 420000, by = 60000)
-axis(1, at = x_ticks, labels = format(x_ticks, big.mark = ",", scientific = FALSE))
-axis(2, at = seq(0, 150, by = 30), las = 1)
+axis(1, at = seq(0, 420000, by = 60000), labels = paste0("$", formatC(seq(0, 420000, by = 60000), format = "d", big.mark = ",")))
+axis(2, at = seq(0, 160, by = 40), las = 1)
 box()
 
-# Smooth normal distribution curve overlay
-x_vals <- seq(0, 420000, length.out = 2000)
-y_vals <- dnorm(x_vals, mean = salary_mean, sd = salary_sd)
-bin_width <- diff(hist_info$breaks)[1]
-lines(x_vals, y_vals * length(ds$salary_in_usd) * bin_width, col = "#0044CC", lwd = 2.5)
+# Overlay scaled normal density curve aligned to frequency counts
+x_grid <- seq(0, 420000, length.out = 500)
+y_norm <- dnorm(x_grid, mean = salary_mean, sd = salary_sd) * length(ds$salary_in_usd) * bin_width
+lines(x_grid, y_norm, col = "#0044CC", lwd = 2.5)
 
-legend("topright", legend = "Normal Curve Overlay", col = "#0044CC", lwd = 2.5, bty = "n")
+legend(
+  "topright",
+  legend = c("Salary Frequency", "Normal Curve Overlay"),
+  fill = c("#A8DFB5", NA),
+  border = c("black", NA),
+  lty = c(NA, 1),
+  lwd = c(NA, 2.5),
+  col = c("black", "#0044CC"),
+  bty = "n"
+)
+
 dev.off()
-# --- Company-Size Comparison: Boxplot (Sahil) ---
-ds$company_size <- factor(ds$company_size, levels = c("S", "M", "L"), labels = c("Small", "Medium", "Large"))
 
+# -------------------------------------------------------------------------
+# 2. Main Plot: Annual Salary (USD) by Company Size
+# -------------------------------------------------------------------------
 png("salary_by_company_size.png", width = 1800, height = 1100, res = 150, type = "cairo")
-par(mar = c(5, 6, 4, 2) + 0.1)
+par(mar = c(5.5, 6.5, 4, 2) + 0.1)
 
-group_cols <- c("#9ECAE1", "#A8DFB5", "#FDD0A2")
+group_counts <- table(ds$company_size)
+group_labels <- paste0(names(group_counts), "\n(n = ", as.numeric(group_counts), ")")
+group_means  <- tapply(ds$salary_in_usd, ds$company_size, mean)
+box_colors   <- c("#F4B183", "#A9D18E", "#9DC3E6")  # Distinct colours for Small, Medium, Large
+
 boxplot(
   salary_in_usd ~ company_size,
   data = ds,
-  col = group_cols,
-  border = "black",
-  main = "Data Scientist Annual Salaries by Company Size (n = 840)",
-  xlab = "Company Size Category",
+  col = box_colors,
+  border = "#1F4E78",
+  main = "Data Scientist Annual Salary by Company Size (n = 840)",
+  xlab = "",
   ylab = "",
+  ylim = c(0, 450000),
+  yaxs = "i",
   axes = FALSE
 )
 
-# Formatted axes and horizontal y-axis labels
-axis(1, at = 1:3, labels = c("Small (n = 28)", "Medium (n = 713)", "Large (n = 99)"))
-y_ticks <- seq(0, 450000, by = 50000)
-axis(2, at = y_ticks, labels = format(y_ticks, big.mark = ",", scientific = FALSE), las = 1)
-mtext("Annual Salary (USD $)", side = 2, line = 4.5)
+axis(1, at = 1:3, labels = group_labels, padj = 0.5, cex.axis = 1.05)
+axis(
+  2,
+  at = seq(0, 450000, by = 75000),
+  labels = paste0("$", formatC(seq(0, 450000, by = 75000), format = "d", big.mark = ",")),
+  las = 1,
+  cex.axis = 1.05
+)
+title(xlab = "Company Size", line = 4.0, cex.lab = 1.1)
+title(ylab = "Annual Salary (USD $)", line = 5.0, cex.lab = 1.1)
 box()
 
-# Mark group means ($58,168, $148,883, $106,550) on the boxplot
-group_means <- tapply(ds$salary_in_usd, ds$company_size, mean)
-points(1:3, group_means, pch = 18, col = "red", cex = 1.5)
+# Plot group means as red diamonds
+points(1:3, as.numeric(group_means), pch = 18, col = "red", cex = 1.7)
 
 legend(
-  "topleft",
-  legend = c("Small", "Medium", "Large", "Group Mean (USD)"),
-  fill = c(group_cols, NA),
-  border = c("black", "black", "black", NA),
+  "topright",
+  legend = c("Small (n = 28)", "Medium (n = 713)", "Large (n = 99)", "Group Mean"),
+  fill = c(box_colors, NA),
+  border = c("#1F4E78", "#1F4E78", "#1F4E78", NA),
   pch = c(NA, NA, NA, 18),
   col = c(NA, NA, NA, "red"),
-  pt.cex = 1.5,
-  bty = "n"
+  pt.cex = c(NA, NA, NA, 1.7),
+  bty = "n",
+  cex = 1.0
 )
+
 dev.off()
