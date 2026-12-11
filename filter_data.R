@@ -9,9 +9,14 @@ ds$company_size <- factor(
   levels = c("S", "M", "L"),
   labels = c("Small", "Medium", "Large")
 )
+cat("Filtered sample size:", nrow(ds), "\n")
 
-cat("Filtered sample size (n):", nrow(ds), "\n")
+cat("\nNumber of records by company size:\n")
 print(table(ds$company_size))
-print(tapply(ds$salary_in_usd, ds$company_size, function(x) round(mean(x), 0)))
+
+cat("\nMean annual salary (USD) by company size:\n")
+print(round(tapply(ds$salary_in_usd, ds$company_size, mean)))
+
+cat("\nMedian annual salary (USD) by company size:\n")
 print(tapply(ds$salary_in_usd, ds$company_size, median))
 
