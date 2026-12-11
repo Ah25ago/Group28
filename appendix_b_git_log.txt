@@ -1,3 +1,12 @@
+commit 339aa61b55c9f454df8b397f037ddb7bbed12a09
+Author: PraveenKumar-Herts <pk25aca@herts.ac.uk>
+Date:   Fri Dec 11 14:30:03 2026 +0000
+
+    Update appendix_b_git_log.txt with latest commits
+
+ appendix_b_git_log.txt | 199 +++++++++++++++++++++----------------------------
+ 1 file changed, 87 insertions(+), 112 deletions(-)
+
 commit f26f9896f1a7436deb6e5e10ac710fb74e3a8585
 Author: Ah25ago <ah25ago@herts.ac.uk>
 Date:   Fri Dec 11 14:26:58 2026 +0000
@@ -85,3 +94,429 @@ Author: Ah25ago <ah25ago@herts.ac.uk>
 Date:   Wed Dec 9 18:22:56 2026 +0000
 
     Merge branch 'main' of https://github.com/Ah25ago/Group28
+
+commit 56ca66738e773f210776ef5fe2a2214495606362
+Merge: 36353a4 d4cfd68
+Author: PraveenKumar-Herts <pk25aca@herts.ac.uk>
+Date:   Wed Dec 9 18:20:10 2026 +0000
+
+    Merge pull request #21 from Ah25ago/appendix-b-git-log
+    
+    Merge pull request #20 from Ah25ago/main
+
+commit d4cfd6847ac5db99bab7fd86584724328175ba36
+Merge: 8417887 36353a4
+Author: PraveenKumar-Herts <pk25aca@herts.ac.uk>
+Date:   Wed Dec 9 18:19:22 2026 +0000
+
+    Merge pull request #20 from Ah25ago/main
+    
+    Merge pull request #19 from Ah25ago/appendix-b-git-log
+
+commit 36353a4fbdfb1d48be997e04c5b2dcbb6073e5b4
+Merge: f957c7e 8417887
+Author: PraveenKumar-Herts <pk25aca@herts.ac.uk>
+Date:   Wed Dec 9 18:18:40 2026 +0000
+
+    Merge pull request #19 from Ah25ago/appendix-b-git-log
+    
+    Merge pull request #18 from Ah25ago/main
+
+commit 84178870c72f2663025eae2a989cfea552b53b61
+Merge: 9f58f40 f957c7e
+Author: PraveenKumar-Herts <pk25aca@herts.ac.uk>
+Date:   Wed Dec 9 18:16:39 2026 +0000
+
+    Merge pull request #18 from Ah25ago/main
+    
+    Merge pull request #17 from Ah25ago/appendix-b-git-log
+
+commit f957c7e0aa518755530379197ee0659f88eed8d7
+Merge: 487fba5 9f58f40
+Author: PraveenKumar-Herts <pk25aca@herts.ac.uk>
+Date:   Wed Dec 9 18:15:52 2026 +0000
+
+    Merge pull request #17 from Ah25ago/appendix-b-git-log
+    
+    Update Analysis.R boxplot colours, axis spacing, and labels
+
+commit 9f58f40c58ee8698cc1361a244fc4592d6882713
+Merge: 9a1abd0 487fba5
+Author: PraveenKumar-Herts <pk25aca@herts.ac.uk>
+Date:   Wed Dec 9 18:11:27 2026 +0000
+
+    Merge branch 'main' into appendix-b-git-log
+
+commit 88b967858dbd98589a7bc1155bd8803ba7e3b319
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Dec 9 18:09:37 2026 +0000
+
+    Export full repository Git log for Appendix B audit trail
+
+ appendix_b_git_log.txt    | 86 +++++++++++++++++++++++++++++++++++++++++++++++
+ report_alignment_notes.md | 10 ++++++
+ 2 files changed, 96 insertions(+)
+
+commit 487fba5387d6bc52fad531c586c371d09be613c5
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Dec 9 18:03:34 2026 +0000
+
+    Rename filter.R to filter_data.R in alignment notes
+
+ report_alignment_notes.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 4a081917f697b7d9856092caa7b23ef125b62bc7
+Merge: 38960cd 93be087
+Author: ManojRayan-herts <zm25ahy@herts.ac.uk>
+Date:   Wed Dec 9 23:27:19 2026 +0530
+
+    Merge pull request #16 from Ah25ago/company-size-boxplot
+    
+    Refine company-size boxplot colours, axis spacing, and labels
+
+commit 93be0877c89bca6d6e7c45ec7740ba6bb307b0ec
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Dec 9 17:55:19 2026 +0000
+
+    Refine company-size boxplot colours, axis spacing, and labels
+
+ Analysis.R | 107 +++++++++++++++++++++++++++++++++++++++----------------------
+ 1 file changed, 69 insertions(+), 38 deletions(-)
+
+commit 9a1abd0e0fb68f85505bc7feadafb6a2d285967c
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Dec 9 17:26:00 2026 +0000
+
+    Update Analysis.R boxplot colours, axis spacing, and labels
+
+ Analysis.R | 109 +++++++++++++++++++++++++++++++++++++++----------------------
+ 1 file changed, 70 insertions(+), 39 deletions(-)
+
+commit 38960cd87cd505d686095ada04405c0a33d49333
+Merge: c458695 89d4f65
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Dec 9 17:10:22 2026 +0000
+
+    Merge pull request #15 from Ah25ago/group-summary-stats
+    
+    Add company-size group summary table to statistical_analysis.R
+
+commit 89d4f65ecf06098f53476102680fff67c649203b
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Dec 9 17:09:37 2026 +0000
+
+    Add company-size group summary table to statistical_analysis.R
+
+ report_alignment_notes.md | 11 +++++++++++
+ statistical_analysis.R    | 12 ++++++++++++
+ 2 files changed, 23 insertions(+)
+
+commit c4586952fe3208cef927a1bdf896c7b22aa75429
+Merge: aa03d20 fc5ac39
+Author: ManojRayan-herts <zm25ahy@herts.ac.uk>
+Date:   Wed Dec 9 22:33:15 2026 +0530
+
+    Merge pull request #14 from Ah25ago/pairwise-t-tests
+    
+    Add Manoj pairwise t-test alignment notes and Section 5.6 entry
+
+commit fc5ac3937c8a6419ad774e5608d1332e6b31596f
+Merge: 2e0da84 aa03d20
+Author: ManojRayan-herts <zm25ahy@herts.ac.uk>
+Date:   Wed Dec 9 22:33:00 2026 +0530
+
+    Merge branch 'main' into pairwise-t-tests
+
+commit 2e0da8433efd8df0ba6dae52dbaa9878ec32d1de
+Author: ManojRayan-herts <zm25ahy@herts.ac.uk>
+Date:   Wed Dec 9 16:54:39 2026 +0000
+
+    Add Manoj pairwise t-test alignment notes and Section 5.6 entry
+
+ report_alignment_notes.md | 45 +++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 45 insertions(+)
+
+commit aa03d20a646d9ea25805ddc37d266e8d2dea1545
+Merge: db89eac 04bbf3d
+Author: ManojRayan-herts <zm25ahy@herts.ac.uk>
+Date:   Wed Dec 9 22:15:57 2026 +0530
+
+    Merge pull request #12 from Ah25ago/report-alignment
+    
+    Revise dataset filter details and clean up commit messages
+
+commit 04bbf3de2e09cc8f9b28e27f895f7bbb76ae7a38
+Merge: 97462c5 db89eac
+Author: ManojRayan-herts <zm25ahy@herts.ac.uk>
+Date:   Wed Dec 9 22:13:59 2026 +0530
+
+    Merge branch 'main' into report-alignment
+
+commit db89eacc0c5d30b87064dbd3e769ad42aa402149
+Merge: f8258d5 1536ad1
+Author: ManojRayan-herts <zm25ahy@herts.ac.uk>
+Date:   Wed Dec 9 22:07:03 2026 +0530
+
+    Merge pull request #11 from Ah25ago/pairwise-t-tests
+    
+    Create statistical_analysis.R with Bonferroni-adjusted pairwise t-tests
+
+commit 1536ad1dd3d2c30c154c8008349813715594e061
+Author: ManojRayan-herts <zm25ahy@herts.ac.uk>
+Date:   Wed Dec 9 16:33:58 2026 +0000
+
+    Create statistical_analysis.R with Bonferroni-adjusted pairwise t-tests
+
+ statistical_analysis.R | 12 +++++++++++-
+ 1 file changed, 11 insertions(+), 1 deletion(-)
+
+commit f8258d5020f7af9d4fe5224b5f70e8485432612f
+Merge: 71a9e8f 9533618
+Author: ManojRayan-herts <zm25ahy@herts.ac.uk>
+Date:   Thu Dec 3 23:32:20 2026 +0000
+
+    Merge pull request #10 from Ah25ago/pairwise-t-tests
+    
+    Create statistical_analysis.R with Bonferroni-adjusted pairwise t-tests
+
+commit 95336180cd9ac38a758f554e0829b981ebdd8954
+Author: ManojRayan-herts <zm25ahy@herts.ac.uk>
+Date:   Thu Dec 3 23:30:29 2026 +0000
+
+    Create statistical_analysis.R with Bonferroni-adjusted pairwise t-tests
+
+ statistical_analysis.R | 24 ++++++++++++++++++++++++
+ 1 file changed, 24 insertions(+)
+
+commit 71a9e8f9388712f11d1201cdfd09a27df0ba0286
+Author: Sahil-herts <sm25alh@herts.ac.uk>
+Date:   Thu Dec 3 23:12:15 2026 +0000
+
+    Add Sahil boxplot alignment notes and Section 5.6 commit entry
+
+ report_alignment_notes.md | 14 ++++++++++++++
+ 1 file changed, 14 insertions(+)
+
+commit 19ef60e3b848aa83026eb42c906ff11558ecb6d2
+Merge: 0e3230c 1717d19
+Author: Sahil-herts <sm25alh@herts.ac.uk>
+Date:   Thu Dec 3 22:55:58 2026 +0000
+
+    Merge pull request #9 from Ah25ago/company-size-boxplot
+    
+    Add company-size salary boxplot with group means and legend to Analysis.R
+
+commit 1717d195f8e972e8d40ec5473eed42e85718f589
+Author: Sahil-herts <sm25alh@herts.ac.uk>
+Date:   Thu Dec 3 22:54:39 2026 +0000
+
+    Add company-size salary boxplot with group means and legend to Analysis.R
+
+ Analysis.R | 42 +++++++++++++++++++++++++++++++++++++++++-
+ 1 file changed, 41 insertions(+), 1 deletion(-)
+
+commit 0e3230c147ba5a7566b7ad582eb33a2b7d3be651
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Thu Dec 3 00:58:45 2026 +0000
+
+    Fix formatting in report_alignment_notes.md
+
+ report_alignment_notes.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 4fa59c2f346915605048e67e13865ecf8911e24d
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Thu Dec 3 00:57:57 2026 +0000
+
+    Update title for Verified Dataset Filter section
+
+ report_alignment_notes.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 4a2b229accf29a012b87073c4a071af489ee41e5
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Thu Dec 3 00:57:08 2026 +0000
+
+    Revise dataset filter details and commit impacts
+    
+    Updated verified dataset filter section and added broader impact descriptions for dataset filtering and visualizations. Removed placeholders for future commit messages.
+
+ report_alignment_notes.md | 7 ++-----
+ 1 file changed, 2 insertions(+), 5 deletions(-)
+
+commit 97462c516285e371f62645dcfe8a1befad54fc95
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Thu Dec 3 00:56:15 2026 +0000
+
+    Revise dataset filter details and clean up commit messages
+    
+    Updated the verified dataset filter section and removed placeholder commit messages.
+
+ report_alignment_notes.md | 7 ++-----
+ 1 file changed, 2 insertions(+), 5 deletions(-)
+
+commit 8677404cc973144cb97bda335bee647de4899a89
+Merge: 624039b dbbb5d0
+Author: kn25aba <kn25aba@herts.ac.uk>
+Date:   Thu Dec 3 00:53:38 2026 +0000
+
+    Merge pull request #8 from Ah25ago/update-notes-krathik
+    
+    Update report alignment notes with Krathik summary stats & Commit entry
+
+commit dbbb5d00cf8a45db03b1872a689bbd478120987e
+Author: Krathik <kn25aba@herts.ac.uk>
+Date:   Thu Dec 3 00:52:16 2026 +0000
+
+    Update report alignment notes with Krathik summary stats and commit entry
+
+ report_alignment_notes.md | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+
+commit 624039b3948efe2ae2f5bda7f2a13fc2c9d6ee42
+Merge: f6659f3 f269358
+Author: kn25aba <kn25aba@herts.ac.uk>
+Date:   Thu Dec 3 00:48:49 2026 +0000
+
+    Merge pull request #7 from Ah25ago/normality-histogram
+    
+    Normality histogram
+
+commit f2693588254629c6345bb882834e00b8f423441f
+Author: Krathik <kn25aba@herts.ac.uk>
+Date:   Thu Dec 3 00:40:34 2026 +0000
+
+    Enable anti-aliasing and high resolution for smooth normal curve
+
+ Analysis.R | 12 ++++++------
+ 1 file changed, 6 insertions(+), 6 deletions(-)
+
+commit 8a263c70002312338372ede51136f5f28c0f0320
+Merge: fb10df5 f6659f3
+Author: kn25aba <kn25aba@herts.ac.uk>
+Date:   Thu Dec 3 00:39:58 2026 +0000
+
+    Merge pull request #6 from Ah25ago/main
+    
+    Merge pull request #5 from Ah25ago/normality-histogram
+
+commit f6659f3790a35f21d83f88a047ed5210325bbe08
+Merge: 19205bf fb10df5
+Author: kn25aba <kn25aba@herts.ac.uk>
+Date:   Thu Dec 3 00:39:09 2026 +0000
+
+    Merge pull request #5 from Ah25ago/normality-histogram
+    
+    Start histogram x-axis and y-axis flush at 0
+
+commit fb10df5feadcdd24c5ae42363eded4ecfeb457be
+Author: Krathik <kn25aba@herts.ac.uk>
+Date:   Thu Dec 3 00:33:55 2026 +0000
+
+    Start histogram x-axis and y-axis flush at 0
+
+ Analysis.R | 23 +++++++++++++++++------
+ 1 file changed, 17 insertions(+), 6 deletions(-)
+
+commit 19205bf6da08c6d9a4874a361093fbd003ffd6ce
+Merge: c109978 ca36472
+Author: kn25aba <kn25aba@herts.ac.uk>
+Date:   Thu Dec 3 00:30:38 2026 +0000
+
+    Merge pull request #4 from Ah25ago/normality-histogram
+    
+    Add summary statistics and normal-curve salary histogram to Analysis.R
+
+commit c10997887115e52ec68826216649d874ab6028f0
+Merge: 2fd2e90 adebd03
+Author: kn25aba <kn25aba@herts.ac.uk>
+Date:   Thu Dec 3 00:27:29 2026 +0000
+
+    Merge pull request #3 from Ah25ago/report-alignment
+    
+    Revise comment on GitHub log output in report
+
+commit adebd037bdd04bc379c98bab9c32199219e0dd70
+Merge: 0d4e190 2fd2e90
+Author: kn25aba <kn25aba@herts.ac.uk>
+Date:   Thu Dec 3 00:27:05 2026 +0000
+
+    Merge branch 'main' into report-alignment
+
+commit ca36472911e3a02f92f491216918614ecfe0b316
+Author: Krathik <kn25aba@herts.ac.uk>
+Date:   Thu Dec 3 00:25:35 2026 +0000
+
+    Add summary statistics and normal-curve salary histogram to Analysis.R
+
+ Analysis.R | 34 ++++++++++++++++++++++++++++++++++
+ 1 file changed, 34 insertions(+)
+
+commit 0d4e19078a74e5941d648216544d77dc093c8373
+Author: kn25aba <kn25aba@herts.ac.uk>
+Date:   Wed Dec 2 23:54:12 2026 +0000
+
+    Revise comment on GitHub log output in report
+    
+    Updated section 5.6 to include a detailed comment on the GitHub log output, highlighting collaborative efforts and contributions.
+
+ report_alignment_notes.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 2fd2e90c59044533559082bcf42253675970b907
+Author: kn25aba <kn25aba@herts.ac.uk>
+Date:   Wed Dec 2 23:52:57 2026 +0000
+
+    Update comment on GitHub log output section
+    
+    Expanded the comment on the GitHub log output to include details about collaborative efforts and contributions throughout the project.
+
+ report_alignment_notes.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 7537eefc3c2cb1156a3418ed425b77f25f2be049
+Merge: ff05427 ca55bb9
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Dec 2 22:38:45 2026 +0000
+
+    Merge pull request #2 from Ah25ago/report-alignment
+    
+    Add verified n=840 filter notes and Section 5.6 Git log draft
+
+commit ca55bb913bbca186a9eeb9646f168eb9a97485ad
+Author: Amulya <ah25ago@herts.ac.uk>
+Date:   Wed Dec 2 22:36:41 2026 +0000
+
+    Add verified n=840 filter notes and Section 5.6 Git log draft
+
+ report_alignment_notes.md | 16 ++++++++++++++++
+ 1 file changed, 16 insertions(+)
+
+commit ff0542733861154210442f525e59a8e40898a497
+Merge: 61d80d4 7fbec33
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Dec 2 22:26:54 2026 +0000
+
+    Merge pull request #1 from Ah25ago/setup-data-filtering
+    
+    Filter dataset by Data Scientist role (n=840) and add .gitignore
+
+commit 7fbec3392a188361d3c0912946e11a2975ca8283
+Author: Amulya <ah25ago@herts.ac.uk>
+Date:   Wed Dec 2 22:21:39 2026 +0000
+
+    Filter dataset by Data Scientist role (n=840) and add .gitignore
+
+ .gitignore    | 16 ++++++++++++++++
+ filter_data.R | 15 +++++++++++++++
+ 2 files changed, 31 insertions(+)
+
+commit 61d80d42f6b86d7dc73cc2954cd3c3115b294b5f
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Nov 11 15:40:35 2026 +0000
+
+    Add files via upload
+
+ Data Science Salary 2021 to 2023.csv | 3762 ++++++++++++++++++++++++++++++++++
+ 1 file changed, 3762 insertions(+)
