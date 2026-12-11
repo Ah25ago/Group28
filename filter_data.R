@@ -13,3 +13,5 @@ ds$company_size <- factor(
 cat("Filtered sample size (n):", nrow(ds), "\n")
 print(table(ds$company_size))
 print(tapply(ds$salary_in_usd, ds$company_size, function(x) round(mean(x), 0)))
+print(tapply(ds$salary_in_usd, ds$company_size, median))
+
