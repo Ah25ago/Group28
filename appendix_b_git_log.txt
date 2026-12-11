@@ -1,3 +1,21 @@
+commit 64a45b479b442dbd6820ba250f432874b01f8ff6
+Merge: 82629b8 624d2e0
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Fri Dec 11 14:54:11 2026 +0000
+
+    Merge pull request #22 from Ah25ago/report-alignment
+    
+    Merge pull request #13 from Ah25ago/main
+
+commit 82629b87214853bbfb66f4d08ee18d5a8658782f
+Author: PraveenKumar-Herts <pk25aca@herts.ac.uk>
+Date:   Fri Dec 11 14:33:26 2026 +0000
+
+    Include full commit history in appendix_b_git_log.txt
+
+ appendix_b_git_log.txt | 435 +++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 435 insertions(+)
+
 commit 339aa61b55c9f454df8b397f037ddb7bbed12a09
 Author: PraveenKumar-Herts <pk25aca@herts.ac.uk>
 Date:   Fri Dec 11 14:30:03 2026 +0000
@@ -236,6 +254,15 @@ Date:   Wed Dec 9 16:54:39 2026 +0000
 
  report_alignment_notes.md | 45 +++++++++++++++++++++++++++++++++++++++++++++
  1 file changed, 45 insertions(+)
+
+commit 624d2e089a093bdf4ca26351feb8a26073f04f27
+Merge: 04bbf3d aa03d20
+Author: ManojRayan-herts <zm25ahy@herts.ac.uk>
+Date:   Wed Dec 9 22:17:30 2026 +0530
+
+    Merge pull request #13 from Ah25ago/main
+    
+    Merge pull request #12 from Ah25ago/report-alignment
 
 commit aa03d20a646d9ea25805ddc37d266e8d2dea1545
 Merge: db89eac 04bbf3d
