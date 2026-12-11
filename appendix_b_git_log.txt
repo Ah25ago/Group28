@@ -1,112 +1,87 @@
-Repository: https://github.com/Ah25ago/Group28.git
+commit f26f9896f1a7436deb6e5e10ac710fb74e3a8585
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Fri Dec 11 14:26:58 2026 +0000
 
-* 7287c86 | 2026-12-09 | Ah25ago |  (HEAD -> main, origin/main, origin/HEAD) Clean up merge markers and duplicate dev.off() in Analysis.R
-* c9a5bc6 | 2026-12-09 | Ah25ago |  Clean up merge markers and duplicate dev.off() in Analysis.R
-* 5c51aaf | 2026-12-09 | Ah25ago |  Refresh appendix_b_git_log.txt with final cleanup commit
-* 92a50ca | 2026-12-09 | Ah25ago |  Remove commented log sections from Analysis.R
-*   2a69567 | 2026-12-09 | Ah25ago |  Merge branch 'main' of https://github.com/Ah25ago/Group28
-|\  
-| *   56ca667 | 2026-12-09 | PraveenKumar-Herts |  Merge pull request #21 from Ah25ago/appendix-b-git-log
-| |\  
-| | *   d4cfd68 | 2026-12-09 | PraveenKumar-Herts |  Merge pull request #20 from Ah25ago/main
-| | |\  
-| | |/  
-| |/|   
-| * | 36353a4 | 2026-12-09 | PraveenKumar-Herts |  Merge pull request #19 from Ah25ago/appendix-b-git-log
-| |\| 
-| | *   8417887 | 2026-12-09 | PraveenKumar-Herts |  Merge pull request #18 from Ah25ago/main
-| | |\  
-| | |/  
-| |/|   
-| * | f957c7e | 2026-12-09 | PraveenKumar-Herts |  Merge pull request #17 from Ah25ago/appendix-b-git-log
-| |\| 
-| | *   9f58f40 | 2026-12-09 | PraveenKumar-Herts |  Merge branch 'main' into appendix-b-git-log
-| | |\  
-| | |/  
-| |/|   
-| | * 9a1abd0 | 2026-12-09 | Ah25ago |  (origin/appendix-b-git-log, appendix-b-git-log) Update Analysis.R boxplot colours, axis spacing, and labels
-* | | 88b9678 | 2026-12-09 | Ah25ago |  Export full repository Git log for Appendix B audit trail
-|/ /  
-* | 487fba5 | 2026-12-09 | Ah25ago |  Rename filter.R to filter_data.R in alignment notes
-* |   4a08191 | 2026-12-09 | ManojRayan-herts |  Merge pull request #16 from Ah25ago/company-size-boxplot
-|\ \  
-| |/  
-|/|   
-| * 93be087 | 2026-12-09 | Ah25ago |  (origin/company-size-boxplot, company-size-boxplot) Refine company-size boxplot colours, axis spacing, and labels
-* |   38960cd | 2026-12-09 | Ah25ago |  Merge pull request #15 from Ah25ago/group-summary-stats
-|\ \  
-| * | 89d4f65 | 2026-12-09 | Ah25ago |  (origin/group-summary-stats, group-summary-stats) Add company-size group summary table to statistical_analysis.R
-|/ /  
-* |   c458695 | 2026-12-09 | ManojRayan-herts |  Merge pull request #14 from Ah25ago/pairwise-t-tests
-|\ \  
-| * \   fc5ac39 | 2026-12-09 | ManojRayan-herts |  Merge branch 'main' into pairwise-t-tests
-| |\ \  
-| |/ /  
-|/| |   
-* | |   aa03d20 | 2026-12-09 | ManojRayan-herts |  Merge pull request #12 from Ah25ago/report-alignment
-|\ \ \  
-| * \ \   04bbf3d | 2026-12-09 | ManojRayan-herts |  Merge branch 'main' into report-alignment
-| |\ \ \  
-| |/ / /  
-|/| | |   
-* | | |   db89eac | 2026-12-09 | ManojRayan-herts |  Merge pull request #11 from Ah25ago/pairwise-t-tests
-|\ \ \ \  
-* \ \ \ \   f8258d5 | 2026-12-03 | ManojRayan-herts |  Merge pull request #10 from Ah25ago/pairwise-t-tests
-|\ \ \ \ \  
-| | | * | | 97462c5 | 2026-12-03 | Ah25ago |  (origin/report-alignment) Revise dataset filter details and clean up commit messages
-| | | | * | 2e0da84 | 2026-12-09 | ManojRayan-herts |  (origin/pairwise-t-tests, pairwise-t-tests) Add Manoj pairwise t-test alignment notes and Section 5.6 entry
-| | | |/ /  
-| | |/| |   
-| | * | | 1536ad1 | 2026-12-09 | ManojRayan-herts |  Create statistical_analysis.R with Bonferroni-adjusted pairwise t-tests
-| |/ / /  
-| * / / 9533618 | 2026-12-03 | ManojRayan-herts |  Create statistical_analysis.R with Bonferroni-adjusted pairwise t-tests
-|/ / /  
-* | | 71a9e8f | 2026-12-03 | Sahil-herts |  Add Sahil boxplot alignment notes and Section 5.6 commit entry
-* | |   19ef60e | 2026-12-03 | Sahil-herts |  Merge pull request #9 from Ah25ago/company-size-boxplot
-|\ \ \  
-| | |/  
-| |/|   
-| * | 1717d19 | 2026-12-03 | Sahil-herts |  Add company-size salary boxplot with group means and legend to Analysis.R
-|/ /  
-* | 0e3230c | 2026-12-03 | Ah25ago |  Fix formatting in report_alignment_notes.md
-* | 4fa59c2 | 2026-12-03 | Ah25ago |  Update title for Verified Dataset Filter section
-* | 4a2b229 | 2026-12-03 | Ah25ago |  Revise dataset filter details and commit impacts
-* |   8677404 | 2026-12-03 | kn25aba |  Merge pull request #8 from Ah25ago/update-notes-krathik
-|\ \  
-| * | dbbb5d0 | 2026-12-03 | Krathik |  (origin/update-notes-krathik) Update report alignment notes with Krathik summary stats and commit entry
-|/ /  
-* |   624039b | 2026-12-03 | kn25aba |  Merge pull request #7 from Ah25ago/normality-histogram
-|\ \  
-| * | f269358 | 2026-12-03 | Krathik |  (origin/normality-histogram) Enable anti-aliasing and high resolution for smooth normal curve
-| * |   8a263c7 | 2026-12-03 | kn25aba |  Merge pull request #6 from Ah25ago/main
-| |\ \  
-| |/ /  
-|/| |   
-* | | f6659f3 | 2026-12-03 | kn25aba |  Merge pull request #5 from Ah25ago/normality-histogram
-|\| | 
-| * | fb10df5 | 2026-12-03 | Krathik |  Start histogram x-axis and y-axis flush at 0
-|/ /  
-* |   19205bf | 2026-12-03 | kn25aba |  Merge pull request #4 from Ah25ago/normality-histogram
-|\ \  
-| * | ca36472 | 2026-12-03 | Krathik |  Add summary statistics and normal-curve salary histogram to Analysis.R
-* | |   c109978 | 2026-12-03 | kn25aba |  Merge pull request #3 from Ah25ago/report-alignment
-|\ \ \  
-| |/ /  
-|/| /   
-| |/    
-| *   adebd03 | 2026-12-03 | kn25aba |  Merge branch 'main' into report-alignment
-| |\  
-| |/  
-|/|   
-* | 2fd2e90 | 2026-12-02 | kn25aba |  Update comment on GitHub log output section
-* |   7537eef | 2026-12-02 | Ah25ago |  Merge pull request #2 from Ah25ago/report-alignment
-|\ \  
-| | * 0d4e190 | 2026-12-02 | kn25aba |  Revise comment on GitHub log output in report
-| |/  
-| * ca55bb9 | 2026-12-02 | Amulya |  Add verified n=840 filter notes and Section 5.6 Git log draft
-|/  
-*   ff05427 | 2026-12-02 | Ah25ago |  (origin/setup-data-filtering) Merge pull request #1 from Ah25ago/setup-data-filtering
-|\  
-| * 7fbec33 | 2026-12-02 | Amulya |  Filter dataset by Data Scientist role (n=840) and add .gitignore
-|/  
-* 61d80d4 | 2026-11-11 | Ah25ago |  Add files via upload
+    Update appendix_b_git_log.txt with latest commits
+
+ appendix_git_log | 87 --------------------------------------------------------
+ 1 file changed, 87 deletions(-)
+
+commit 290907e0ab4a86ec15ffd0006aba2a82ad1ffaa1
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Fri Dec 11 14:22:27 2026 +0000
+
+    Update appendix_git_log with latest script commit
+
+ appendix_git_log | 87 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 87 insertions(+)
+
+commit 6ff0605fafb00437316949d069dae155c1a3921c
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Fri Dec 11 14:08:57 2026 +0000
+
+    Label mean and median salary output
+
+ filter_data.R | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+
+commit f0fdcaf99f4cbdddba6a37fe709816556bc7bc71
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Fri Dec 11 14:03:01 2026 +0000
+
+    Add median salary by company size
+
+ filter_data.R | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 456a469e2a29bdf93f631102c723fc450a3272f2
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Dec 9 18:55:33 2026 +0000
+
+    Update appendix_b_git_log.txt with latest main commits
+
+ appendix_b_git_log.txt | 7 +++++--
+ 1 file changed, 5 insertions(+), 2 deletions(-)
+
+commit 7287c86ee0810716a0b763058a958b1e9cdb3703
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Dec 9 18:46:04 2026 +0000
+
+    Clean up merge markers and duplicate dev.off() in Analysis.R
+
+ Analysis.R | 3 ---
+ 1 file changed, 3 deletions(-)
+
+commit c9a5bc61e9cae9f40f75a9d768ebcfefe06a9f1d
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Dec 9 18:39:36 2026 +0000
+
+    Clean up merge markers and duplicate dev.off() in Analysis.R
+
+ Analysis.R | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+commit 5c51aaf0cdd131d516617ea9b9299bf3eef92328
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Dec 9 18:37:48 2026 +0000
+
+    Refresh appendix_b_git_log.txt with final cleanup commit
+
+ appendix_b_git_log.txt | 31 +++++++++++++++++++++++++++----
+ 1 file changed, 27 insertions(+), 4 deletions(-)
+
+commit 92a50cae43c98350d342f104131bf5371c6e36f7
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Dec 9 18:35:02 2026 +0000
+
+    Remove commented log sections from Analysis.R
+
+ Analysis.R | 14 +++++---------
+ 1 file changed, 5 insertions(+), 9 deletions(-)
+
+commit 2a69567976a7f3fba0b85fd3366fb4ff4fb7c306
+Merge: 88b9678 56ca667
+Author: Ah25ago <ah25ago@herts.ac.uk>
+Date:   Wed Dec 9 18:22:56 2026 +0000
+
+    Merge branch 'main' of https://github.com/Ah25ago/Group28
